@@ -23,7 +23,7 @@ What I pushed most recently, updated daily by a GitHub Action.
 <!-- build-log:start -->
 | When | Project | Latest commit |
 | --- | --- | --- |
-| 5 days ago | [contrapeso](https://github.com/eduardosalomonm/contrapeso) | Publica Contrapeso, juego de lógica de 50 niveles |
+| 6 days ago | [contrapeso](https://github.com/eduardosalomonm/contrapeso) | Publica Contrapeso, juego de lógica de 50 niveles |
 | 1 week ago | [margin-map](https://github.com/eduardosalomonm/margin-map) | Lead public Margin Map copy with the promotion simulator |
 | 2 weeks ago | [nido-calma](https://github.com/eduardosalomonm/nido-calma) | Voz nueva: las cinco meditaciones con la voz B elegida |
 | 3 weeks ago | [tu-inflacion-no-es-el-ipc](https://github.com/eduardosalomonm/tu-inflacion-no-es-el-ipc) | Hacerla compartible: apuesta, máquina del tiempo, imagen para redes y p… |
