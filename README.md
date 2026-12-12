@@ -24,10 +24,10 @@ What I pushed most recently, updated daily by a GitHub Action.
 | When | Project | Latest commit |
 | --- | --- | --- |
 | 2 weeks ago | [contrapeso](https://github.com/eduardosalomonm/contrapeso) | Publica Contrapeso, juego de lógica de 50 niveles |
-| 2 weeks ago | [margin-map](https://github.com/eduardosalomonm/margin-map) | Lead public Margin Map copy with the promotion simulator |
+| 3 weeks ago | [margin-map](https://github.com/eduardosalomonm/margin-map) | Lead public Margin Map copy with the promotion simulator |
 | 3 weeks ago | [nido-calma](https://github.com/eduardosalomonm/nido-calma) | Voz nueva: las cinco meditaciones con la voz B elegida |
-| 4 weeks ago | [tu-inflacion-no-es-el-ipc](https://github.com/eduardosalomonm/tu-inflacion-no-es-el-ipc) | Hacerla compartible: apuesta, máquina del tiempo, imagen para redes y p… |
-| 5 weeks ago | [pomodoro-musculo](https://github.com/eduardosalomonm/pomodoro-musculo) | Beta 0.9.0: validación del conteo, avisos por calendario y logros |
+| 5 weeks ago | [tu-inflacion-no-es-el-ipc](https://github.com/eduardosalomonm/tu-inflacion-no-es-el-ipc) | Hacerla compartible: apuesta, máquina del tiempo, imagen para redes y p… |
+| 6 weeks ago | [pomodoro-musculo](https://github.com/eduardosalomonm/pomodoro-musculo) | Beta 0.9.0: validación del conteo, avisos por calendario y logros |
 <!-- build-log:end -->
 
 ## Business software
