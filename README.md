@@ -23,7 +23,7 @@ What I pushed most recently, updated daily by a GitHub Action.
 <!-- build-log:start -->
 | When | Project | Latest commit |
 | --- | --- | --- |
-| yesterday | [cercavet](https://github.com/eduardosalomonm/cercavet) | Validar fechas reales y duración de citas al exportar el calendario |
+| 2 days ago | [cercavet](https://github.com/eduardosalomonm/cercavet) | Validar fechas reales y duración de citas al exportar el calendario |
 | 2 weeks ago | [contrapeso](https://github.com/eduardosalomonm/contrapeso) | Publica Contrapeso, juego de lógica de 50 niveles |
 | 3 weeks ago | [margin-map](https://github.com/eduardosalomonm/margin-map) | Lead public Margin Map copy with the promotion simulator |
 | 4 weeks ago | [nido-calma](https://github.com/eduardosalomonm/nido-calma) | Voz nueva: las cinco meditaciones con la voz B elegida |
